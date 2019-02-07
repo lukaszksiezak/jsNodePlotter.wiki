@@ -1,17 +1,42 @@
 # Client-Server Node.JS application containerized in Docker.  
 
-An article I present is a practical walk-through Docker, Docker-Compose, NodeJS and MongoDb containerization, socket communication between containers,  
+An article I present, is a practical walk-through Docker, Docker-Compose, NodeJS and MongoDb containerization and socket communication between containers (socket.io). The application itself is a Node hosed, AngularJS application, presenting real time signals on the webpage. For testing purposes, data provider was implemented, in order to feed the charts with some 'random' data. 
+
+As I wanted to focus on practical part, and I didn't want to rephrase all the articles which explain basics of the concept hidden behind Docker, I prepared a short FAQ with links which I found useful when I was looking for the answers.
+
+## Content
+
+0. Intro: Docker - should I use it? Well, it depends...
+1. Containers: FAQ with links.
+2. Example app: presentation of the application: architecture, files organization, screenshots.
+3. Containerizing application: Docker and Docker-Compose: setup, build and deploy.
+4. Outro
 
 ## Intro
 
-It's been awhile, since Docker was introduced (according to Wiki, official release took place in 2013). We may say it is a mature project, which has been successfully used in production environment and has significantly impacted on Continuous Integration and Continuous Delivery processes. However, dockerization of applications lead some teams into troubles (I recommend classic read: [History of failure](https://thehftguy.com/2016/11/01/docker-in-production-an-history-of-failure/)). As all the solutions which we decide to incorporate into our project, the first thing to do, is to clearly specify the purpose - so we should be able to name the problems we have and we should (at least) have a plan how to use the proposed solution in order to resolve them. It is also good to list strong and weak points of the  chosen tool and spend some time making a proof of concept of our idea. 
+`It works on my machine`. Everyone in the industry heard that sentence and, most of the times, it was a sign of the severe problem. Not properly isolated dev environment, missing dependency, library version mismatch are only a few drops in the waterfall of problems that may be a root cause of not working setup on a different machine. To target such issues, people came up with app container idea.
 
-If you found yourself in the situation, that you considered Docker as the potential solution to your problems but you don't really have practical experience with it, I encourage you to go through the example I prepared. I hope that the article will help you understand the concept hidden behind Docker and that given example can be used as a reference point in putting your application into containers!
+It's been awhile, since Docker was introduced (according to Wiki, official release took place in 2013). We may say it is a mature project, which has been successfully used in production environment and has significantly impacted on Continuous Integration and Continuous Delivery processes. However, dockerization of applications lead some teams into troubles (I recommend classic read: [History of failure](https://thehftguy.com/2016/11/01/docker-in-production-an-history-of-failure/)). As with all 'hype' concepts, there are a lot of people who just want to follow the new trends and jump into new technology as soon as it is possible, but sometimes it is also good to hold your horses and really go through pros and cons of the tools, which we want to incorporate into our project.
 
-# Content
+If you found yourself in the situation, that you considered Docker as the potential solution in your project, but you don't really have practical experience with it, I encourage you to go through the example I prepared. I hope that the article will help you understand the concept hidden behind Docker and that given example can be used as a reference point in putting your application into containers.
 
-1. A short description 
 
-# Containers. Docker and Docker-Compose.  
+## Containers: FAQ with links.
 
+1. What is Docker?
+- [Wiki - pretty straightforward explanation of the concept](https://en.wikipedia.org/wiki/Docker_(software))
+- [docker.com - nice charts and visualizations of the concept](https://www.docker.com/resources/what-container)
+- [opensource.com - includes link to YT presentation, also worth watching](https://opensource.com/resources/what-docker)
+
+2. What is Docker-Compose?
+- [docker.com - basic concept and full documentation](https://docs.docker.com/compose/overview/)
+- [medium.freecodecamp.org - nice recipe for docker-compose file](https://medium.freecodecamp.org/the-ups-and-downs-of-docker-compose-how-to-run-multi-container-applications-bf7a8e33017e)
+
+3. What is the difference between Virtual Machine and Container? 
+- [devops.com - simple overview](https://devops.com/docker-vs-vms/)
+- [stackoverflow.com - as usual, place of interesting discussions](https://stackoverflow.com/questions/16047306/how-is-docker-different-from-a-virtual-machine)
+
+4. What is DockerHub?
+- [searchitoperations.techtarget.com - short article explaining the topic](https://searchitoperations.techtarget.com/definition/Docker-Hub)
+- [docker.com - the source of knowledge in this case](https://www.docker.com/products/docker-hub)
 
