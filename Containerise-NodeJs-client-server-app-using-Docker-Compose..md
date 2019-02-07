@@ -40,3 +40,14 @@ If you found yourself in the situation, that you considered Docker as the potent
 - [searchitoperations.techtarget.com - short article explaining the topic](https://searchitoperations.techtarget.com/definition/Docker-Hub)
 - [docker.com - the source of knowledge in this case](https://www.docker.com/products/docker-hub)
 
+5. Docker image vs Docker container
+- [shellhacks.com - comparison and clear explanation](https://www.shellhacks.com/docker-image-vs-container/)
+- [codefresh.io - I appreciate gifs in that article](https://codefresh.io/docker-tutorial/hello-whale-images-vs-containers-docker/)
+
+6. Should I use Docker?
+- [linode.com - list of pros for Docker](https://www.linode.com/docs/applications/containers/when-and-why-to-use-docker/)
+- [airpair.com - another list](https://www.airpair.com/docker/posts/8-proven-real-world-ways-to-use-docker)
+
+7. Why shouldn't I use Docker?
+- [channelfutures.com - list of Docker's weak points](https://www.channelfutures.com/open-source/when-not-to-use-docker-understanding-the-limitations-of-containers)
+- [theftguy.com - mentioned earlier: History of failure](https://thehftguy.com/2016/11/01/docker-in-production-an-history-of-failure/)
