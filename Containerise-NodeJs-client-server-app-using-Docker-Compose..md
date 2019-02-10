@@ -46,7 +46,7 @@ If you found yourself in the situation, that you considered Docker as the potent
 
 6. Should I use Docker?
 - [linode.com - list of pros for Docker](https://www.linode.com/docs/applications/containers/when-and-why-to-use-docker/)
-- [airpair.com - another list](https://www.airpair.com/docker/posts/8-proven-real-world-ways-to-use-docker)
+- [airpair.com - another list with Docker advantages](https://www.airpair.com/docker/posts/8-proven-real-world-ways-to-use-docker)
 
 7. Why shouldn't I use Docker?
 - [channelfutures.com - list of Docker's weak points](https://www.channelfutures.com/open-source/when-not-to-use-docker-understanding-the-limitations-of-containers)
