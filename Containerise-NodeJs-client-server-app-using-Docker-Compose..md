@@ -51,3 +51,17 @@ If you found yourself in the situation, that you considered Docker as the potent
 7. Why shouldn't I use Docker?
 - [channelfutures.com - list of Docker's weak points](https://www.channelfutures.com/open-source/when-not-to-use-docker-understanding-the-limitations-of-containers)
 - [theftguy.com - mentioned earlier: History of failure](https://thehftguy.com/2016/11/01/docker-in-production-an-history-of-failure/)
+
+## Example app: presentation of the application: architecture, files organization, screenshots
+
+Let me start with the presentation of the application. As it was written in the intro, the goal was to develop a data server, collecting data from distributed data-providers (for instance some sensors) and present incoming values on the live chart. Below, you can see a screenshot of an application collecting data from two receivers:
+
+[UI screenshot]
+
+Before going into details, just one more graphic, presenting an architecture and data-flow logic:
+
+[Architecture]
+
+As presented in the image above, it may be noticed that the hearth of the application is DataServer. It is NodeJS hosted, JS application which is using NoSql (Mongo) database as a data storage. DataServer is responsible for listening on TCP port for new data providers, storing incoming data into database and providing data for plotting service (AngularJS app which is responsible for feeding the chart area on the webpage). 
+DataProviders are (in case of presented application, for demo purposes) fake services which generates some 'random' data and send them to the DataServer. However, any application (no matter the platform and chosen technology) could be a provider, as we are using standard TCP/IP socket connection. The only requirement would be sending _introduction_ (IntroduceYourself method) and then sending data in proper format via socket on port 1337.
+User Interface is a AngularJs application, where the service is responsible for presenting received data from the server and refreshing plot area with incoming values. It uses plotly.js library for charts and bootstrap for styling.
