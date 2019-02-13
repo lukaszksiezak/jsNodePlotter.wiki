@@ -14,7 +14,7 @@ As I wanted to focus on practical part, and I didn't want to rephrase all the ar
 
 ## Intro
 
-`It works on my machine`. Everyone in the industry heard that sentence and, most of the times, it was a sign of the new, difficult-to-reproduce issue. Not properly isolated dev environment, missing dependency, library version mismatch are only a few possibilities in the pool of problems which may be a root cause of not working setup on a different machine. To target such issues, people came up with app container idea.
+`It works on my machine`. Everyone in the industry heard that sentence and, most of the times, it was a sign of a new, difficult-to-reproduce issue. Not properly isolated dev environment, missing dependency, library version mismatch are only a few possibilities in the pool of problems which may be a root cause of not working setup on a different machine. To target such issues, people came up with app container idea.
 
 It's been awhile, since Docker was introduced (according to Wiki, official release took place in 2013). We may say it is a mature project, which has been successfully used in production environment and has significantly impacted on Continuous Integration and Continuous Delivery processes. However, dockerization of applications lead some teams into troubles (I recommend classic read: [History of failure](https://thehftguy.com/2016/11/01/docker-in-production-an-history-of-failure/)). As with all concepts which gained community 'hype', there are a lot of people who just want to follow the new trends and jump into new technology as soon as it is possible. But sometimes, it is also good to re-think it twice and really go through pros and cons of the tools, which we want to incorporate into our project.
 
