@@ -73,7 +73,7 @@ Before diving into containerization, let's have a look at files structure in the
 [ Files tree view ]
 In the root folder we can see standard NodeJS app files. `Package.json` is responsible for defining dependencies and standard behavior of `build` and `install` commands. The only uncanny thing, which is probably worth explaining is the definition of `Build` command:
 `"build": "babel src -d dataPresenter/scripts"`
-It is a transpilation request for the files written in `/src` directory and copying an output to `/dataPresenter/scripts`. The reason for that is the fact, that I have written this application in the beginning of 2016, when IE browser had not yet supported ecmascript6, whereas it was simply more convenient for me to use that standard and transpile the code to fully supported ES2015. There wouldn't be any issue with using ES6 sources currently, however for Docker presentation, it may still be useful, as we add this additional step when building our container. 
+It is a transpilation request for the files written in `/src` directory and copying an output to `/dataPresenter/scripts`. The reason for that is the fact, that the application have been written in the beginning of 2016, when IE browser had not yet supported ecmascript6, whereas it was simply more convenient to use newer standard and transpile the code to fully supported ES2015. Even though, there would not be any issue with using ES6 sources currently, for Docker presentation, it may still have some educational value, as it adds an additional step for building the container. 
 
 Directory `/src` contains ES6 js sources, which are transpiled and moved to `/dataPresenter/scripts/` dir. 
 
