@@ -63,5 +63,18 @@ Before going into details, just one more graphic, presenting an architecture and
 [Architecture]
 
 As presented in the image above, it may be noticed that the hearth of the application is DataServer. It is NodeJS hosted, JS application which is using NoSql (Mongo) database as a data storage. DataServer is responsible for listening on TCP port for new data providers, storing incoming data into database and providing data for plotting service (AngularJS app which is responsible for feeding the chart area on the webpage). 
-DataProviders are (in case of presented application, for demo purposes) fake services which generates some 'random' data and send them to the DataServer. However, any application (no matter the platform and chosen technology) could be a provider, as we are using standard TCP/IP socket connection. The only requirement would be sending _introduction_ (IntroduceYourself method) and then sending data in proper format via socket on port 1337.
+
+DataProviders are (in case of presented application, for demo purposes) fake services which generates some 'random' data and send them to the DataServer. In fact, any application (no matter the platform and chosen technology) could be a provider, as we are using standard TCP/IP socket connection. The only requirement would be sending _introduction_ message (`IntroduceYourself` method) and then send the data in a proper format via socket on port 1337.
+
 User Interface is a AngularJs application, where the service is responsible for presenting received data from the server and refreshing plot area with incoming values. It uses plotly.js library for charts and bootstrap for styling.
+
+Before diving into containerization, let's have a look at files structure in the project:
+
+[ Files tree view ]
+In the root folder we can see standard NodeJS app files. `Package.json` is responsible for defining dependencies and standard behavior of `build` and `install` commands. The only uncanny thing, which is probably worth explaining is the definition of `Build` command:
+`"build": "babel src -d dataPresenter/scripts"`
+It is a transpilation request for the files written in `/src` directory and copying an output to `/dataPresenter/scripts`. The reason for that is the fact, that I have written this application in the beginning of 2016, when IE browser had not yet supported ecmascript6, whereas it was simply more convenient for me to use that standard and transpile the code to fully supported ES2015. There wouldn't be any issue with using ES6 sources currently, however for Docker presentation, it may still be useful, as we add this additional step when building our container. 
+
+Directory `/src` contains ES6 js sources, which are transpiled and moved to `/dataPresenter/scripts/` dir. 
+
+Directory `/dataPresenter/scripts/` contains all the needed files to start the application. 
