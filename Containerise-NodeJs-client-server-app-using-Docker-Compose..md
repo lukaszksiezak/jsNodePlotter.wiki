@@ -2,7 +2,7 @@
 
 An article I present, is a practical walk-through Docker, Docker-Compose, NodeJS and MongoDb containerization and socket communication between containers (socket.io). The application itself is a Node hosed, AngularJS application, presenting real time signals on the webpage. For testing purposes, data provider was implemented, in order to feed the charts with some 'random' data. 
 
-As I wanted to focus on practical part, I skip theoretical intro explaining Docker basics. If you think, that you may need some introduction to Docker concept, I encourage you to go through Docker documentation and articles already available in the web. At the end of the article I listed a few links, in my opinion, worth reading.  
+As I wanted to focus on practical part, I skip theoretical intro explaining Docker basics. If you need some introduction to Docker concept, I encourage you to go through Docker documentation and articles already available in the web. At the end of the article, I also listed a few links, in my opinion, worth checking out.  
 
 ## Content
 
