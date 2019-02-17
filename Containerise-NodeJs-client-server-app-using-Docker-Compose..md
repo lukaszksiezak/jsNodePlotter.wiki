@@ -68,6 +68,8 @@ DataProviders are (in case of presented application, for demo purposes) fake ser
 
 User Interface is a AngularJs application, where the service is responsible for presenting received data from the server and refreshing plot area with incoming values. It uses plotly.js library for charts and bootstrap for styling.
 
+### Project organization
+
 Before diving into containerization, let's have a look at files structure in the project:
 
 [ Files tree view ]
